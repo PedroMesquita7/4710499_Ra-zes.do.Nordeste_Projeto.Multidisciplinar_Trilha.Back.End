@@ -1,0 +1,4 @@
+ID,Cliente,Itens,Total,Pagamento,Data
+1,Pedro Mesquita,"[{'nome': 'Bolo de Rolo', 'preco': 6}, {'nome': 'Bolo de Rolo', 'preco': 6}, {'nome': 'Suco de Mangaba', 'preco': 7}]",19,Cartão Crédito,25/05/2026 17:42
+2,Pedro Mesquita,"[{'nome': 'Bolo de Rolo', 'preco': 6}, {'nome': 'Suco de Caju', 'preco': 7}]",13,PIX,25/05/2026 17:42
+1,Pedrooo,"[{'nome': 'Suco de Caju', 'preco': 7}, {'nome': 'Suco de Graviola', 'preco': 7}, {'nome': 'Mungunzá', 'preco': 6}]",20,Dinheiro,25/05/2026 18:00

@@ -1,0 +1,28 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="anyio" />
+          <option value="appdirs" />
+          <option value="exceptiongroup" />
+          <option value="h11" />
+          <option value="html5lib" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="importlib-metadata" />
+          <option value="markdown-it-py" />
+          <option value="mdurl" />
+          <option value="more-itertools" />
+          <option value="Pygments" />
+          <option value="rich" />
+          <option value="sniffio" />
+          <option value="toolz" />
+          <option value="webencodings" />
+          <option value="zipp" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

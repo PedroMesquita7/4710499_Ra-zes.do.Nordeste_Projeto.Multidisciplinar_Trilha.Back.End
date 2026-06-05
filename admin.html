@@ -1,0 +1,46 @@
+<h1>Login Admin</h1>
+
+<input id="user" placeholder="Usuario">
+<input id="senha" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+
+<div id="painel" style="display:none">
+    <h2>Pedidos</h2>
+    <button onclick="carregar()">Atualizar</button>
+    <ul id="lista"></ul>
+</div>
+
+<script>
+
+function login(){
+    fetch("/login",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({
+            usuario: document.getElementById("user").value,
+            senha: document.getElementById("senha").value
+        })
+    })
+    .then(r=>{
+        if(r.ok){
+            document.getElementById("painel").style.display="block"
+        }else{
+            alert("Senha inválida")
+        }
+    })
+}
+
+function carregar(){
+    fetch("/pedidos")
+    .then(r=>r.json())
+    .then(lista=>{
+        let ul = document.getElementById("lista")
+        ul.innerHTML = ""
+
+        lista.forEach(p=>{
+            ul.innerHTML += `<li>Pedido ${p.id} - ${p.cliente} - R$ ${p.total}</li>`
+        })
+    })
+}
+
+</script>
